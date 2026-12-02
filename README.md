@@ -12,7 +12,7 @@ I design and lead scalable UI, API, backend, and data automation frameworks; int
 
 | Area | Technologies |
 |---|---|
-| **Languages** | Java, JavaScript, TypeScript |
+| **Languages** | Java, JavaScript, TypeScript, Python |
 | **UI Automation** | Playwright, Selenium WebDriver, Cypress, WebDriverIO, Appium (mobile) |
 | **API Testing** | REST Assured, Postman, Bruno, SoapUI, Swagger/OpenAPI, GraphQL, Karate DSL, Parasoft |
 | **Frameworks & Practices** | Page Object Model, Data-Driven, Keyword-Driven, Hybrid, Cucumber BDD, TestNG, JUnit, Maven |
@@ -34,6 +34,13 @@ I design and lead scalable UI, API, backend, and data automation frameworks; int
 - **Mobile Automation** — Appium (Java) on real devices via BrowserStack and Sauce Labs, reusing web Page Object patterns.
 - **Event-Driven & Cloud Validation** — AWS Lambda, SQS, SNS workflows: message publishing, queue processing, retries, DLQs, and downstream data consistency.
 - **Quality Gates** — SonarQube checks, code reviews, and automation standards to keep frameworks maintainable and release-ready.
+
+---
+
+## Code Projects
+
+- **[Playwright + TypeScript Framework](https://github.com/sailavanya-sdet/playwright-typescript-framework)** — UI automation framework: Page Object Model, custom fixtures, data-driven tests, parallel cross-browser execution, GitHub Actions CI.
+- **[API Automation — REST Assured](https://github.com/sailavanya-sdet/api-automation-rest-assured)** — REST API testing with REST Assured, TestNG and Maven: reusable request/response specifications, POJO (de)serialisation, data-driven tests, CI.
 
 ---
 
